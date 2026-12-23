@@ -1,23 +1,43 @@
-<p align="center">
-  <img src="https://media1.tenor.com/m/EIRt4oIBRKQAAAAC/baymax-low-battery.gif" alt="Baymax running on low battery" width="434">
+<div align="center">
+
+<img src="https://media1.tenor.com/m/EIRt4oIBRKQAAAAC/baymax-low-battery.gif" alt="Baymax running on low battery" width="434">
+
+# Hi, I'm lowbattery 🔋
+
+**Developer and researcher. A poet for machines.**
+
+</div>
+
+Welcome in, pull up a chair. I build friendly tools that live on your own computer, so you can say what you mean and get things done. My battery says 10%, but there is always enough charge for one more commit.
+
+## In my charging dock
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&logo=electron&logoColor=9FEAF9" alt="Electron">
+  <img src="https://img.shields.io/badge/Node.js-3C873A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Claude_Agent_SDK-C15F3C?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Agent SDK">
+  <img src="https://img.shields.io/badge/MCP-444444?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/Whisper_on_Groq-B8432B?style=flat-square" alt="Whisper on Groq">
 </p>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="lowbattery. Developer and researcher. A poet for machines." width="500"></picture>
-</p>
+## Come say hi
 
-<p align="center">I build friendly tools that live on your own computer.</p>
 
-<br>
+Found a bug, have an idea, or just want to compare battery levels? Open an issue on any of my repos. Kind notes and odd questions are both welcome.
 
-<p align="center">
-  <a href="https://github.com/lowbattery-dev/thumb-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-flow-dark.svg"><img src="assets/thumb-flow-light.svg" alt="Thumb Flow. Voice dictation that types clean text into any app. Hold two keys, talk, let go." width="49%"></picture></a>
-  <a href="https://github.com/lowbattery-dev/frog-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/frog-bot-dark.svg"><img src="assets/frog-bot-light.svg" alt="Frog Bot. A team of AI agents that live on your computer, work together, and ask before they act." width="49%"></picture></a>
-</p>
+<sub>Currently plugged into: <a href="https://github.com/lowbattery-dev/thumb-flow">thumb-flow</a> · <a href="https://github.com/lowbattery-dev/frog-bot">frog-bot</a></sub>
 
-<br>
+<div align="center">
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-1-dark.svg"><img src="assets/tools-1-light.svg" alt="TypeScript, JavaScript, React, Electron" width="400"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-2-dark.svg"><img src="assets/tools-2-light.svg" alt="Node.js, Vite, Claude SDK, MCP" width="400"></picture>
-</p>
+```text
+battery  [##..................]  10%
+status   still here, still building
+```
+
+<sub>Are you satisfied with your visit? If so, you may now deactivate this tab. 🤍</sub>
+
+</div>
